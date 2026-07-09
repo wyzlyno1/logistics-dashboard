@@ -9,7 +9,7 @@
 
 ## 🚀 在线体验
 
-> 🌐 **在线体验**：https://wyzlyno1-logistics-dashboard.streamlit.app
+> 🌐 **在线体验**：https://logistics-dashboard-9fkcaqmv2hsyacwgz4mtnh.streamlit.app
 
 本地运行：
 ```bash
