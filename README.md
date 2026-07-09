@@ -9,7 +9,7 @@
 
 ## 🚀 在线体验
 
-> 部署后在此添加 Streamlit Cloud 链接
+> 🌐 **在线体验**：https://wyzlyno1-logistics-dashboard.streamlit.app
 
 本地运行：
 ```bash
